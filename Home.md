@@ -1,11 +1,1 @@
-# ⚠️ We're Not Building a Framework
-> 📘 **Framework** : _a basic structure underlying a system or concept_
-## We're Putting Together a Tool-set 🧰 
-
-***
-
-### 📦 Necessary Features:
-* URL Routing
-* Global State Management
-* Command-line Utility 
-* More to come...
+The Goal is to build a sturdy foundation that's built to support any structure we need; But we're not trying to build a framework, we are working on putting together a tool-set.  
