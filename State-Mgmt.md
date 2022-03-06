@@ -1,4 +1,5 @@
 Easy to use, modular state management solution.  Both the successor to and the replacement for VueX.
+### Define A Store Module
 ```js
 import { defineStore } from 'pinia'
 
@@ -9,42 +10,17 @@ export const useStore = defineStore('main', {
 })
 ```
  _Meanwhile in another file..._
+### Load an instance of the store
 ```js
-
-import { useStore } from '@/stores/counter'
-
-export default {
-  setup() {
+    import { useStore } from './stores/counter'
     const store = useStore()
-
-    return {
-      // you can return the whole store instance to use it in the template
-      store,
-    }
-  },
-}
 ```
-
-In order to extract properties from the store while keeping its reactivity, you need to use storeToRefs()
+### Preserving Reactivity
+In order to extract properties from the store while keeping its reactivity, you need to use `storeToRefs()`
 ```js 
-import { storeToRefs } from 'pinia'
-
-export default defineComponent({
-  setup() {
+    import { storeToRefs } from 'pinia'
     const store = useStore()
-    // `name` and `doubleCount` are reactive refs
-    // This will also create refs for properties added by plugins
-    // but skip any action or non reactive (non ref/reactive) property
-    const { name, doubleCount } = storeToRefs(store)
-    // the increment action can be just extracted
-    const { increment } = store
-
-    return {
-      name,
-      doubleCount
-      increment,
-    }
-  },
-})
+    const { name, doubleCount } = storeToRefs(store) // `name` and `doubleCount` are reactive refs
+    const { increment } = store // the increment action can be just extracted
 ```
 
