@@ -1,6 +1,5 @@
+## Language agnostic
 <sub>**The goal is to write code that humans can read**</sub>
-
-## DRY
 #### **Don't Repeat Yourself**
 
 ## Vue
