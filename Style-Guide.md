@@ -1,23 +1,48 @@
-## Language agnostic
-<sub>**The goal is to write code that humans can read**</sub>
-#### **Don't Repeat Yourself**
+  
+ ### Objects
 
-## Vue
+ ### Arrays
 
-+ *All components **must** use Composition API* 
+ ### Functions
 
-+ *All components **must** utilize the syntax outlined in the Script Setup RFC*
+ ### Arrow Functions
 
-+ *Always use semantic (**Read: Easily Understood**) variable names*
+ ### Modules
 
-#### Import Order:
+ ### Generators
 
-1. Anything imported from vue
-2. Composables
-3. 3rd Party components
-4. Custom components 
-5. Anything else 
+ ### Properties
 
-#### Emits
+ ### Variables
 
-Events emitted by a component should be outlined in the array passed to ```defineEmit```
+ ### Hoisting
+
+ ### Blocks
+
+ ### Control Statements
+
+ ### Comments
+
+ ### Whitespace
+
+ ### Semicolons
+
+ ### Naming Conventions 
+
+ ### Events 
+
+ ### Testing
+
+ ### Performance
+
+ ### Resources
+
+ ### In the Wild
+
+ ### Translations 
+
+ ### Contributors
+
+ ### License
+
+ ### Amendments
